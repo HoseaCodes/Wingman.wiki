@@ -1,8 +1,8 @@
 <ul>
-  <li>Top level page
+  <li>Home</>
+  <li>Minutes
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>Meeting 01 (04/05/24)</li>
     </ul>
 </li>
 </ul>
