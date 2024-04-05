@@ -1,4 +1,4 @@
-Wingman App
+## Wingman App
 
 **Meeting Notes: Wingman App Development Team**
 
