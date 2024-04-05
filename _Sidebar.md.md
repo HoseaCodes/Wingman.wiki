@@ -2,7 +2,7 @@
   <li>Home</li>
   <li>Minutes
     <ul>
-      <li><a href=“https://github.com/HoseaCodes/WingmanIOS/wiki/Minutes-Meeting-01”>Meeting 01 (04/05/24)</a></li>
+      <a href=“https://github.com/HoseaCodes/WingmanIOS/wiki/Minutes-Meeting-01”>Meeting 01 (04/05/24)</a>
     </ul>
 </li>
 </ul>
