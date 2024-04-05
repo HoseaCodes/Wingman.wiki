@@ -6,3 +6,5 @@
     </ul>
 </li>
 </ul>
+
+[Meeting Notes](https://github.com/HoseaCodes/WingmanIOS/wiki/Minutes-Meeting-01)
